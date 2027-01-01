@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Orbita Online</title><style>__CSS__</style></head>
+<body>
+<header><div class="bar">
+<div class="brand"><img src="data:image/png;base64,__LOGO__" alt="">ORBITA</div>
+<nav></nav><div class="right" id="user"></div>
+<div id="languages" role="group" aria-label="Language">
+  <button type="button" data-language="en" lang="en" title="English" aria-label="English">EN</button>
+  <button type="button" data-language="ru" lang="ru" title="Russian" aria-label="Russian">RU</button>
+</div>
+</div></header>
+<main></main>
+<template id="art"><img class="art" src="data:image/webp;base64,__ART__" alt="Astronaut overlooking a ringed planet"></template>
+<dialog id="dialog"></dialog>
+<dialog id="wait"><h3 id="task"></h3><progress></progress><small id="amount"></small></dialog>
+<div role="status" id="toast" hidden></div>
+<script type="application/json" id="ru-messages">__RU__</script>
+<script>__SCRIPT__</script>
+</body></html>

@@ -1,0 +1,16 @@
+/client/target/
+/client/edition.txt
+/client/endpoint.txt
+/server/distribution.json
+**/.vercel/
+**/node_modules/
+.env
+.env.*
+*.exe
+*.pdb
+*.log
+**/session.json
+**/qausers.json
+**/cache.json
+.DS_Store
+Thumbs.db
